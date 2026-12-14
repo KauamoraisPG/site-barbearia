@@ -1,0 +1,734 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@keyframes movendo-direita {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(5px);
+        opacity: 0;
+    }
+}
+
+@keyframes movendo-esquerda {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(-5px);
+        opacity: 0;
+    }
+}
+
+@keyframes pisca {
+    0% {
+        transform: scale(0.3);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1.1);
+        opacity: 0;
+    }
+}
+
+body::-webkit-scrollbar {
+    width: 5px;
+    background-color: #323436;
+}
+
+body::-webkit-scrollbar-thumb {
+    border-radius: 5px;
+    background-color: #f1b900;
+}
+
+.dragging {
+    cursor: grabbing;
+    user-select: none;
+}
+
+#online {
+    display: inline-flex;
+}
+
+.movendo-direita {
+    animation: movendo-direita 1.5s ease infinite;
+}
+
+.movendo-esquerda {
+    animation: movendo-esquerda 1.5s ease infinite;
+}
+
+.pulsar {
+    animation: pisca 1.2s ease infinite;
+}
+
+.fa-circle {
+    color: #10b981;
+}
+
+:root {
+    --cor-borda: #b3b3b323;
+    --cor-card: #181A1E;
+    --cor-fundo: #0F1012;
+    --cor-botao: #10b981;
+    --texto2: #9D9AA6;
+    --fonte-texto: Inter;
+    --fonte-titulo: Anton:
+}
+
+a {
+    text-align: center;
+    display: block;
+    text-decoration: none;
+}
+
+.fonte-titulo {
+    font-family: var(--fonte-titulo), sans-serif;
+    font-weight: 700;
+}
+
+.fonte-texto {
+    font-family: var(--fonte-texto), sans-serif;
+    font-weight: 500;
+}
+
+#vip {
+    color: #f1b900;
+    border: 1x solid #f1b900;
+    background-color: #f1b9004f;
+}
+
+#border-vip {
+    border: 1px solid #f1b9006b;
+}
+
+.amarelo {
+    color: #f1b900;
+}
+
+.indentacao {
+    text-indent: 20px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100dvw;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+    background-color: var(--cor-fundo);
+    color: white;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+/*Parte do header*/
+header {
+    background-color: var(--cor-fundo);
+    z-index: 2;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 30px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.logo {
+
+}
+
+.menu {
+    display: none;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.menu ul {
+    list-style: none;
+    width: 100%;
+}
+
+.menu ul li{
+    padding: 3px 7px;
+    font-size: 0.75rem;
+    margin: 0px 10px;
+    display: inline-block;
+    color: #c9c9c9;
+    transition: all 0.3s ease;
+}
+
+.menu ul li:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    color: #ffffff;
+}
+
+.whatsapp-header {
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: transparent;
+    border-radius: 7px;
+    background-color: var(--cor-botao);
+    box-shadow: 0px 0px 5px #10b98175;
+    transition: all 0.3s;
+}
+
+.whatsapp-header:hover {
+    cursor: pointer;
+    background-color: #108f64;
+}
+
+/*Parte da section banner*/
+.banner {
+    background: url(../imagens/fundo-banner.jpg) no-repeat left center;
+    background-size: cover;
+    padding: 40px 20px;
+    margin-top: 52px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.container-banner-info {
+    transition: margin 0.3s ease;
+    max-width: 500px;
+    min-width: 350px;
+}
+
+.horario-nota .p-avaliacao-banner {
+    color: yellow;
+}
+.horario-nota .p-horario-banner {
+    color: #1fd699;
+    margin-left: 0px;
+}
+
+.horario-nota .p-separador {
+    color: #b3b3b380;
+}
+
+.horario-nota p {
+    font-weight: 400;
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin: 0px 5px;
+    position: relative;
+    top: -1px;
+}
+
+.horario-nota {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    padding: 4px 10px;
+    margin: 5px 0px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 20px;
+    background-color: var(--cor-fundo);
+}
+
+.banner h1 {
+    font-size: 3rem;
+    line-height: 45px;
+}
+
+.banner .texto-banner {
+    margin: 25px 0px;
+    color: #b9b9b9;
+}
+
+.botao-banner {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao-banner .whatsapp {
+    width: 100%;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 600;
+    padding: 12px 22px;
+    border: transparent;
+    border-radius: 7px;
+    background-color: var(--cor-botao);
+    box-shadow: 0px 0px 5px var(--cor-botao);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-banner .whatsapp:hover {
+    cursor: pointer;
+    background-color: #108f64;
+    transform: translateY(-2px);
+}
+
+.botao-banner .preco{
+    width: 100%;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 600;
+    padding: 12px 22px;
+    border: 1px solid #7a7a7a2a;
+    border-radius: 7px;
+    background-color: #1b1d20;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-banner .preco:hover {
+    cursor: pointer;
+    background-color: #5a5a5a;
+    transform: translateY(-2px);
+}
+
+.pontos-positivos {
+    display: flex;
+    margin-top: 25px;
+}
+
+.pontos-positivos p {
+    font-size: 0.75rem;
+    margin: 0px 15px 40px 0px;
+    color: #d3d3d3;
+}
+
+/*Parte da section de tabela de preço*/
+
+.tabela-preco {
+    padding: 100px 25px 80px 25px;
+    border-bottom: 1px solid var(--cor-borda);
+    scroll-margin-top: 50px;
+    overflow: hidden;
+}
+
+.seta-esquerda-tabela {
+    scale: 3;
+    position: relative;
+    left: -9px;
+    top: 280px;
+}
+
+.seta-direita-tabela {
+    scale: 3;
+    position: relative;
+    right: -98%;
+    bottom: 254px;
+}
+
+.container-tabela {
+    height: auto;
+    margin-top: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 0px 20px;
+}
+
+.container-tabela::-webkit-scrollbar {
+    width: 0;
+}
+
+.titulo-tabela {
+    text-align: center;
+}
+
+.tabela-destaque {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.tabela-titulo {
+    font-size: 1.8rem;
+    line-height: 33px;
+    margin: 6px 0px;
+}
+
+.desc-tabela {
+    font-size: 0.75rem;
+    color: var(--texto2);
+}
+
+.card-tabela {
+    margin: auto;
+    min-width: 350px;
+    min-height: 460px;
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.imagem-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: 280px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda);
+}
+
+.imagem-card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.container-legenda-corte {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.legenda-card {
+    width: 100%;
+}
+
+.titulo-corte, .tempo-corte {
+    display: inline-block;
+}
+
+.titulo-corte {
+    font-size: 1.4rem;
+}
+
+.tempo-corte {
+    position: relative;
+    top: -3px;
+    font-size: 0.6rem;
+    margin-left: 5px;
+    padding: 2px 8px;
+    background-color: #323436;
+    color: var(--texto2);
+    border-radius: 5px;
+}
+
+.desc-corte {
+    font-size: 0.75rem;
+    color: var(--texto2);
+    margin-bottom: 12px;
+}
+
+.preco-tabela {
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--cor-borda);
+}
+
+.preco-tabela p {
+    font-size: 1.1rem;
+    margin-top: 12px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 7px;
+}
+
+.whatsapp-tabela {
+    font-size: 0.7rem;
+    color: white;
+    font-weight: 600;
+    padding: 8px 15px;
+    border: transparent;
+    border-radius: 7px;
+    background-color: var(--cor-botao);
+    box-shadow: 0px 0px 5px #10b98175;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.whatsapp-tabela:hover {
+    cursor: pointer;
+    background-color: #108f64;
+}
+
+/*Parte de combos de serviço*/
+
+.combos {
+    padding: 60px 25px 80px 25px;
+    background-color: var(--cor-card);
+    border-bottom: 1px solid var(--cor-borda);
+    scroll-margin-top: 50px;
+    overflow: hidden;
+}
+
+.destaque-combo {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.combo-titulo {
+    font-size: 1.8rem;
+    line-height: 33px;
+    margin: 6px 0px;
+}
+
+.mensagem-combo {
+    font-size: 0.8rem;
+    color: var(--texto2);
+    margin-bottom: 30px;
+}
+
+.seta-esquerda-combo {
+    z-index: 2;
+    scale: 3;
+    position: relative;
+    left: -9px;
+    top: 185px;
+}
+
+.seta-direita-combo {
+    z-index: 2;
+    scale: 3;
+    position: relative;
+    right: -98%;
+    bottom: 230px;
+}
+
+.container-card-combo {
+    z-index: 1;
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 0px 20px;
+}
+
+.container-card-combo::-webkit-scrollbar {
+    width: 0;
+}
+
+.card-combo {
+    min-width: 300px;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-fundo);
+}
+
+.detalhes-combo {
+    min-height: 250px;
+}
+
+.combo-categoria {
+    width: fit-content;
+    font-size: 0.7rem;
+    border-radius: 5px;
+    padding: 3px 7px;
+    color: #c4c4c4;
+    background-color: #2e3238;
+    margin-bottom: 10px;
+}
+
+.titulo-combo {
+    font-size: 1.3rem;
+    line-height: 25px;
+}
+
+.duracao-combo {
+    font-size: 0.7rem;
+    color: var(--texto2);
+    margin-bottom: 20px;
+}
+
+.tipo-combo {
+    margin: 10px 0px;
+    font-size: 0.75rem;
+    color: #c5c5c5;
+}
+
+.valor-combo {
+    width: 100%;
+    border-top: 1px solid #4e576371;
+}
+
+.p-valor-combo {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin: 10px 0px;
+}
+
+.whatsapp-combo {
+    width: 100%;
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: transparent;
+    border-radius: 8px;
+    background-color: var(--cor-botao);
+    transition: all 0.3s;
+}
+
+.whatsapp-combo:hover {
+    cursor: pointer;
+    background-color: #108f64;
+}
+
+/*Parte da localização*/
+
+.local {
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 40px 25px 60px 25px;
+    border-bottom: 1px solid var(--cor-borda);
+    scroll-margin-top: 50px;
+}
+
+.detalhe-local {
+    width: 100%;
+}
+
+.card-local {
+    width: 100%;
+    height: fit-content;
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.destaque-local {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.titulo-local {
+    font-size: 1.8rem;
+    line-height: 33px;
+    margin: 6px 0px;
+}
+
+.endereco {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.desc-endereco {
+    font-size: 0.8rem;
+    color: var(--texto2);
+    margin-bottom: 10px;
+}
+
+.horario-dia {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.desc-horario-dia {
+    font-size: 0.8rem;
+    color: var(--texto2);
+}
+
+.container-botao-local {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 10px;
+    margin: 20px 0px;
+}
+
+.whatsapp-local {
+    width: 100%;
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 600;
+    padding: 10px 10px;
+    border: transparent;
+    border-radius: 8px;
+    background-color: var(--cor-botao);
+    transition: all 0.3s;
+}
+
+.whatsapp-local:hover {
+    cursor: pointer;
+    background-color: #108f64;
+}
+
+.link-local {
+    width: 100%;
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: 1px solid #7a7a7a2a;
+    border-radius: 7px;
+    background-color: #1b1d20;
+    transition: all 0.3s;
+}
+
+.link-local:hover {
+    cursor: pointer;
+    background-color: #5a5a5a;
+}
+
+.mapa-local {
+    display: flex;
+    align-items: center;
+    flex-flow: column nowrap;
+    overflow: hidden;
+    border-radius: 15px;
+    width: 100%;
+    height: 300px;
+}
+
+.mapa {
+    border-radius: 15px;
+    width: 100%;
+    height: 100%;
+}
+
+/*Parte do rodapé do site*/
+.rodape {
+    padding: 20px 30px;
+    text-align: center;
+    font-size: 0.7rem;
+    color: var(--texto2);
+}
+
+.rodape a {
+    text-decoration: none;
+    font-weight: 600;
+    display: inline;
+}
+
+

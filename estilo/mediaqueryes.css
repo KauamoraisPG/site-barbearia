@@ -1,0 +1,168 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 544px) {
+.botao-banner {
+    flex-flow: row nowrap;
+}
+
+.botao-banner .whatsapp {
+    width: 270px;
+    padding: 10px 10px;
+}
+
+.botao-banner .preco{
+    width: 245px;
+}
+
+.card-tabela {
+    flex-basis: 350px;
+    flex-shrink: 1;
+    flex-grow: 0;
+}
+
+.combos {
+    display: flex;
+    justify-content: center;
+}
+
+.container-combo {
+    width: 75%;
+}
+
+.container-botao-local {
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.whatsapp-local {
+    width: 70%;
+}
+
+.link-local {
+    width: 30%;
+}
+}
+
+@media screen and (min-width: 670px) {
+.menu {
+    display: block;
+    }
+
+.whatsapp-local {
+    width: 400px;
+}
+}
+
+@media screen and (min-width: 820px) {
+
+.seta-esquerda-tabela, .seta-esquerda-combo {
+    display: none;
+}
+
+.seta-direita-tabela, .seta-direita-combo {
+    display: none;
+}
+
+.container-card-combo {
+    cursor: default;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 250px);
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-combo {
+    min-width: 250px;
+}
+
+.container-tabela {
+    cursor: default;
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 350px);
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu {
+    opacity: 1;
+}
+
+.card-local {
+    margin: auto;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 20px;
+    max-width: 1000px;
+    height: 500px;
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 15px;
+    padding: 35px;
+    justify-content: space-between;
+}
+
+.container-detalhes {
+    height: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-evenly;
+}
+
+.detalhe-local {
+    width: 400px;
+}
+
+.container-botao-local {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0px 0px 0px;
+}
+
+.mapa-local {
+    width: 50%;
+    height: auto;
+}
+
+.whatsapp-local {
+    width: 270px;
+}
+
+.link-local {
+    width: fit-content;
+}
+}   
+
+@media screen and (min-width: 1024px) {
+
+.container-banner-info {
+    margin-left: 100px;
+}
+
+.pontos-positivos p {
+    font-size: 0.8rem;
+}
+
+.banner {
+    padding: 100px 20px;
+}
+
+.container-card-combo {
+    grid-template-columns: repeat(auto-fit, 300px);
+}
+
+.card-combo {
+    min-width: 300px;
+}
+}  

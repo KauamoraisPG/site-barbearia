@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nome da loja</title>
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <link rel="stylesheet" href="estilo/style.css">
+    <link rel="stylesheet" href="estilo/mediaqueryes.css">
+    <script src="https://kit.fontawesome.com/1710c92549.js" crossorigin="anonymous"></script>
+    <script src="script/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="#" alt="">
+            Logo Marca
+        </div>
+        <div>
+            <nav class="menu">
+                <ul>
+                    <li id="inicio fonte-texto"><p class="fonte-texto" onclick="topo()">Inicio</p></li>
+                    <li id="tabela fonte-texto"><p class="fonte-texto" onclick="tabela()">Tabela</p></li>
+                    <li id="combos fonte-texto" onclick="combo()"><p class="fonte-texto">Combos</p></li>
+                    <li id="localizacao fonte-texto"><p class="fonte-texto" onclick="local()">Localização</p></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="botao-header">
+            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-header"><i class="fa-regular fa-calendar-check"></i> Agendar horário</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="container-banner-info">
+                <div class="horario-nota">
+                    <span id="online"><i class="fa-solid fa-circle pulsar"></i></span><p class="p-horario-banner fonte-texto" id="loja-aberta">Loja aberta</p>
+                    <p class="p-separador">|</p>
+                    <p class="p-avaliacao-banner fonte-texto"><i class="fa-solid fa-star"></i> 5 (9+ avaliações)</p>
+                </div>
+                <h1>SEU <span class="amarelo">ESTILO</span> EM UM SÓ LUGAR..</h1>
+                <p class="texto-banner">Corte degradê, barba na toalha quente e acabamento impecável com resenha boa e cerveja gelada. Escolha seu serviço abaixo e garanta sua vaga em 10 segundos pelo WhatsApp.</p>
+                <div class="botao-banner">
+                    <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp">
+                        <i class="fa-regular fa-calendar-check"></i> Agendar agora pelo aplicativo
+                    </a>
+                    <button class="preco" onclick="tabela()">
+                        Ver tabela de preços <i class="fa-solid fa-arrow-down amarelo"></i>
+                    </button>
+                </div>
+                <div class="pontos-positivos">
+                    <p><i class="fa-regular fa-circle-check amarelo"></i> Atendimento marcado</p>
+                    <p><i class="fa-regular fa-circle-check amarelo"></i> Ar condicionado</p>
+                    <p><i class="fa-regular fa-circle-check amarelo"></i> Wifi</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabela-preco" id="tabela-preco">
+            <div class="titulo-tabela">
+                <p class="tabela-destaque amarelo  fonte-texto">TABELA TRANSPARENTE<p>
+                <h1 class="tabela-titulo">ESCOLHA SEU SERVIÇO E CLIQUE PARA MARCAR</h1>
+                <p class="desc-tabela">Ao clicar em agendar, você já vai direto para o WhatsApp com o serviço escolhido preenchido.</p>
+            </div>
+
+            <i class="fa-solid fa-angle-left seta-esquerda-tabela movendo-esquerda"></i>
+            <div class="container-tabela">
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">BARBA</h1>
+                            <p class="tempo-corte">15min</p>
+                            <br>
+                            <p class="desc-corte">Acabamento na navalha</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 30,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">CORTE DE CABELO</h1>
+                            <p class="tempo-corte">30min</p>
+                            <br>
+                            <p class="desc-corte">Acabamento na navalha, lavagem, e finalização com pomada modeladora</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 35,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">CORTE NA TESOURA</h1>
+                            <p class="tempo-corte">30min</p>
+                            <br>
+                            <p class="desc-corte">Corte na tesoura e acabamento na navalha</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 40,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">CORTE NAVALHADO</h1>
+                            <p class="tempo-corte">40min</p>
+                            <br>
+                            <p class="desc-corte">Corte na tesoura e acabamento na navalha</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 40,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">LIMPEZA DE PELE</h1>
+                            <p class="tempo-corte">35min</p>
+                            <br>
+                            <p class="desc-corte">Limpeza de pele com pano aquecido e umidificador</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 30,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">PIGMENTAÇÃO</h1>
+                            <p class="tempo-corte">30min</p>
+                            <br>
+                            <p class="desc-corte">Corte na tesoura e acabamento na navalha</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 25,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">PROGRESSIVA</h1>
+                            <p class="tempo-corte">1h 10min</p>
+                            <br>
+                            <p class="desc-corte">Processo de progressiva com finalização</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 80,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">DEPILAÇÃO NARIZ</h1>
+                            <p class="tempo-corte">20min</p>
+                            <br>
+                            <p class="desc-corte">Depilação do nariz com maquina ou tesoura</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 25,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">DEPILAÇÃO ORELHA</h1>
+                            <p class="tempo-corte">20min</p>
+                            <br>
+                            <p class="desc-corte">Depilação da orelha com maquina ou tesoura</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 25,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">GRAXA</h1>
+                            <p class="tempo-corte">25min</p>
+                            <br>
+                            <p class="desc-corte">Pomada modeladora no cabelo ou barba</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 30,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">HIDRATAÇÃO BARBA</h1>
+                            <p class="tempo-corte">25min</p>
+                            <br>
+                            <p class="desc-corte">Hidratação da barba com umidificador e pomada</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 20,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">HIDRATAÇÃO DO CABELO</h1>
+                            <p class="tempo-corte">25min</p>
+                            <br>
+                            <p class="desc-corte">Hidratação do cabelo com lavagem e pomada</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 20,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-tabela">
+                    <div class="imagem-card">
+                        <img src="imagens/interrogacao.png" alt="Foto Do Corte" draggable="false">
+                    </div>
+                    <div class="container-legenda-corte">
+                        <div class="legenda-card">
+                            <h1 class="titulo-corte">SOBRANCELHA</h1>
+                            <p class="tempo-corte">10min</p>
+                            <br>
+                            <p class="desc-corte">Acabamento da sombrancelha feita na navalha</p>
+                        </div>
+                        <div class="preco-tabela">
+                            <p class="amarelo  fonte-texto">R$ 15,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-tabela">
+                                <i class="fa-regular fa-calendar-check"></i> Agendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+            <i class="fa-solid fa-angle-right seta-direita-tabela movendo-direita"></i>
+        </section>
+
+        <section class="combos" id="combos">
+            <div class="container-combo">
+                <div class="cabecalho-combo">
+                    <p class="destaque-combo amarelo  fonte-texto">MAIS PEDIDOS DA SEMANA</p>
+                    <h1 class="combo-titulo">COMBOS COMPLETOS COM DESCONTO</h1>
+                    <p class="mensagem-combo">Economize fazendo o pacote completo e saia renovado da cadeira.</p>
+                </div>
+                
+                <i class="fa-solid fa-angle-left seta-esquerda-combo movendo-esquerda"></i>
+                <div class="container-card-combo">
+
+                    <div class="card-combo">
+                        <div class="detalhes-combo">
+                            <p class="combo-categoria fonte-texto">CLÁSSICO</p>
+                            <h1 class="titulo-combo">CORTE + BARBA</h1>
+                            <p class="duracao-combo fonte-texto">Duração média: 40min</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Corte na tesoura e maquina</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Acabamento na navalha</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Luzes + Lavagem e finalização com pomada</p>
+                        </div>
+                        <div class="valor-combo">
+                            <p class="p-valor-combo fonte-texto amarelo">R$ 65,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-combo">
+                                <i class="fa-regular fa-calendar-check"></i> Reservar combo
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card-combo amarelo" id="border-vip">
+                        <div class="detalhes-combo">
+                            <p class="combo-categoria fonte-texto" id="vip">VIP</p>
+                            <h1 class="titulo-combo">CORTE + LUZES</h1>
+                            <p class="duracao-combo fonte-texto">Duração média: 1h 50min</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Corte na tesoura e maquina</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Acabamento na navalha</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Luzes + Lavagem e finalização com pomada</p>
+                        </div>
+                        <div class="valor-combo">
+                            <p class="p-valor-combo fonte-texto amarelo">R$ 120,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-combo">
+                                <i class="fa-regular fa-calendar-check"></i> Reservar combo
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card-combo amarelo" id="border-vip">
+                        <div class="detalhes-combo">
+                            <p class="combo-categoria fonte-texto" id="vip">VIP</p>
+                            <h1 class="titulo-combo">CORTE + PLATINADO</h1>
+                            <p class="duracao-combo fonte-texto">Duração média: 1h 50min</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Corte na tesoura e maquina</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Acabamento na navalha</p>
+                            <p class="tipo-combo"><i class="fa-solid fa-check amarelo"></i> Platinado + Lavagem e finalização com pomada</p>
+                        </div>
+                        <div class="valor-combo">
+                            <p class="p-valor-combo fonte-texto amarelo">R$ 150,00</p>
+                            <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-combo">
+                                <i class="fa-regular fa-calendar-check"></i> Reservar combo
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+                <i class="fa-solid fa-angle-right seta-direita-combo movendo-direita"></i>
+
+            </div>
+
+        </section>
+
+        <section class="local" id="local">
+            <div class="card-local">
+                <div class="container-detalhes">
+                    <div class="detalhe-local">
+                        <p class="destaque-local amarelo fonte-texto">ONDE ESTAMOS</p>
+                        <h1 class="titulo-local">FACÍL DE CHEGAR E FACÍL DE ESTACIONAR!</h1>
+                        <p class="endereco"><i class="fa-solid fa-location-dot amarelo"></i> Av. Perimetral, 4 - Camping Clube Nacional</p>
+                        <p class="desc-endereco indentacao">Ao lado do posto de gasolina</p>
+                        <p class="horario-dia"><i class="fa-regular fa-clock amarelo"></i> Segunda a Sábado: 09h às 20h</p>
+                        <p class="desc-horario-dia indentacao">Domingo: 09:00 ás 12h</p>
+                    
+                    </div>
+                    <div class="container-botao-local">
+                        <a href="https://app.faroldabarbearia.com.br/agendar/lapixacorte" target="_blank" class="whatsapp-local">
+                            <i class="fa-regular fa-calendar-check"></i> Agendar no aplicativo
+                        </a>
+                        <a href="https://maps.app.goo.gl/vwEMTg8Bmwn5vzRW6" target="_blank" class="link-local">
+                            <i class="fa-solid fa-location-arrow amarelo"></i> Abrir Mapa
+                        </a>
+                    </div>
+                </div>
+                <div class="mapa-local">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3839.820944977826!2d-48.266149524181785!3d-15.760608684874944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935bc70047139ca1%3A0xedafc6c0620068e5!2sBarbearia%20lapixa%20du%20corte!5e0!3m2!1spt-BR!2sbr!4v1797206431958!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="mapa"></iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Lapixa Du Corte 2026</p>
+        <br>
+        <p>Site criado por <a href="https://github.com/KauamoraisPG" target="_blank" class="amarelo">Kaua Morais</a> &copy; | Direitos reservados</p>
+    </footer>
+</body>
+</html>
